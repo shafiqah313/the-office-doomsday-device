@@ -1,8 +1,8 @@
 
 # The Office: Doomsday Device – Penetration Testing 
 
-**Student:** Muhammad Izz Aqasha
-**Section:** L01-B03  
+**Name:** Muhammad Izz Aqasha  
+**Lab:** L01-B03  
 **Target:** The Office: Doomsday Device (VulnHub)  
 **Difficulty:** Easy  
 **Date:** 30 December 2026
