@@ -1,7 +1,7 @@
 
-# The Office: Doomsday Device – Penetration Testing Report
+# The Office: Doomsday Device – Penetration Testing 
 
-**Student:** [Member's Name]  
+**Student:** Muhammad Izz Aqasha
 **Section:** L01-B03  
 **Target:** The Office: Doomsday Device (VulnHub)  
 **Difficulty:** Easy  
@@ -25,7 +25,7 @@ The testing environment was configured using VirtualBox with a host-only network
 | Network Configuration | VirtualBox Host-Only |
 | Network Range | `192.168.56.0/24` |
 
-> **Assessment Progress:** A total of 2 out of 8 flags were successfully obtained. The remaining services and potential attack vectors were also investigated.
+
 
 ---
 
@@ -397,5 +397,5 @@ Overall, the exercise demonstrated the importance of performing systematic enume
 
 ---
 
-**End of Report**
+
 
